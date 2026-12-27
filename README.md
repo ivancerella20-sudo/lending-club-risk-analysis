@@ -23,8 +23,6 @@ Project work for *Statistical Methods for Data Mining* (Metodi Statistici per il
 
 ## Files
 - `lending_club.R`: full analysis script
-- `report.pdf`: written report (Italian)
-- `slides.pptx`: presentation (Italian)
 
 Data not included because of size: `accepted_2007_to_2018Q4.csv.gz` (Lending Club accepted loans 2007–2018).
 Packages: data.table, VIM, FactoMineR, factoextra, cluster, mclust, rpart, rpart.plot, pROC, boot, ggplot2.
